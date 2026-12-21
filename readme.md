@@ -15,6 +15,7 @@ I always follow a responsible disclosure policy to avoid any unintended harm to 
 
 ## IrfanView
 * CVE-2026-121517 [MITRE](https://www.cve.org/CVERecord?id=CVE-2026-121517)
+* CVE-2026-155962 [MITRE](https://www.cve.org/CVERecord?id=CVE-2026-155962)
 
 ## Datadog's GuardDog
 

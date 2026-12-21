@@ -17,7 +17,7 @@ IrfanView can load a plain-text file containing a list of paths (one per line, l
 *   **Vulnerability Type**:
     * CWE-121: Stack-based Buffer Overflow
 
-*   **CVE ID**: Not assigned yet
+*   **CVE ID**: CVE-2026-155962
 
 *   **Reported by**: dwbruijn
 
