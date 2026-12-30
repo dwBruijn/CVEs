@@ -1,5 +1,7 @@
 # TP-Link Omada Fusion Pro Stack-based Buffer Overflow Leads to Pre-auth Root RCE
 
+A stack-based buffer overflow exists in the chm service's SLP long-connection server on TCP port 6000. It allows an unauthenticated attacker on the LAN to overwrite the saved return address with an oversized Content-Type header, thus leading to Remote Code Execution as root.
+
 | | |
 |---|---|
 | Product | Omada Fusion Pro 2.5G (UN) V1.0 all-in-one gateway + VMS/NVR |
@@ -8,6 +10,7 @@
 | Service | SLP "long connection" server, **TCP 6000, bound `0.0.0.0`** |
 | Prerequisites | A TCP socket on the LAN. No credentials, no TLS, no adoption, no admin action. |
 | Impact | Remote Code Execution as Root |
+| CVE ID | Not assigned yet |
 
 ## Root cause
 
