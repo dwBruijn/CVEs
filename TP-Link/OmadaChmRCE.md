@@ -1,4 +1,4 @@
-# Pre-auth Root RCE in TP-Link Omada Fusion Pro (`chm`, TCP 6000)
+# TP-Link Omada Fusion Pro Stack-based Buffer Overflow Leads to Pre-auth Root RCE
 
 | | |
 |---|---|
