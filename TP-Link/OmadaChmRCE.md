@@ -1,4 +1,4 @@
-# Pre-auth remote root RCE in TP-Link Omada Fusion Pro (`chm`, TCP 6000)
+# Pre-auth Root RCE in TP-Link Omada Fusion Pro (`chm`, TCP 6000)
 
 | | |
 |---|---|
