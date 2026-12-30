@@ -70,7 +70,7 @@ The absent canary is why the saved link register reaches `ret` unchecked.
 
 ## Exploit
 
-```
+```Python
 #!/usr/bin/env python3
 """
 F2 - TP-Link Omada Fusion Pro: unauthenticated remote root RCE in `chm` (TCP 6000).
