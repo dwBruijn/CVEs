@@ -3,7 +3,7 @@
 | | |
 |---|---|
 | Product | Omada Fusion Pro 2.5G (UN) V1.0 — all-in-one gateway + VMS/NVR |
-| Firmware | Fusion Pro 2.5G(UN)_V1_4.0.3 Build 20261106 [Download](https://support.omadanetworks.com/fr/download/firmware/fusion-pro-2.5g/)|
+| Firmware | Fusion Pro 2.5G(UN)_V1_4.0.3 Build 20261106 and all previous versions [Download](https://support.omadanetworks.com/fr/download/firmware/fusion-pro-2.5g/)|
 | Component | `/usr/bin/chm` |
 | Service | SLP "long connection" server, **TCP 6000, bound `0.0.0.0`** |
 | Prerequisites | A TCP socket on the LAN. No credentials, no TLS, no adoption, no admin action. |
